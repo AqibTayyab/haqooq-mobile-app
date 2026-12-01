@@ -3,9 +3,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=HAQOOQ&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Multilingual%20Citizen%20Legal%20Guide%20and%20Safety%20App&descAlignY=60&descSize=20" alt="HAQOOQ banner" />
 
 ### ⚖️ Know your rights. Stay safe. Get prepared.
-
+### **🏆 Build with AI Multan 2026 · SKYRA Pakistan**
 </div>
-**🏆 Build with AI Multan 2026 · SKYRA Pakistan**
 
 <p>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
